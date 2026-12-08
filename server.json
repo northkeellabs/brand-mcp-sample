@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.northkeellabs/brand-mcp-sample",
+  "title": "Brand tokens MCP server (sample)",
+  "description": "Sample remote MCP server: brand design tokens, colour rules and WCAG contrast checks. Read-only.",
+  "repository": {
+    "url": "https://github.com/northkeellabs/brand-mcp-sample",
+    "source": "github"
+  },
+  "websiteUrl": "https://northkeellabs.com/mcp-server-for-your-api",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://brand-mcp.northkeellabs.com/mcp"
+    }
+  ]
+}
